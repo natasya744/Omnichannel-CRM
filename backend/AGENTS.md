@@ -2,7 +2,7 @@
 
 ## 1. Project Context
 
-This is the backend of **OmniChannel CRM**, built with Python 3.12+ and FastAPI.
+This is the backend of **OmniChannel CRM**, built with Python 3.13 and FastAPI.
 
 **Architecture:** Modular monolith with channel-specific adapters.
 
